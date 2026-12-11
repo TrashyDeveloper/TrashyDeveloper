@@ -1,6 +1,6 @@
 ## Hi, I'm Lumien!</br>
 
-[-] I’m currently a Plugin Developer across many games but mainly on <b>SCP:SL</b> and <b>Minecraft</b>.</br>
+[-] I’m currently a Plugin Developer across many games but mainly on <b>SCP:SL</b>.</br>
 [-] I’m learning <b>F#</b> and <b>Ruby</b> for fun!</br>
 [-] I mainly use <b>Python</b>, <b>JS</b>, <b>C#</b> but i sometimes using <b>C++</b> or <b>Lua</b>.</br>
 [-] one of the fun facts i have is that i really hate <b>C++</b> and <b>C#</b>, but it is what it is -_-</br>
